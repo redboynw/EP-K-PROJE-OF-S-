@@ -1,0 +1,67 @@
+/* Genel Stil */
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(0,0,0,0.85);
+    padding: 20px 0;
+    transition: 0.3s;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin: 0 15px;
+}
+
+.nav-link:hover {
+    color: #d4af37 !important; /* Altın Sarısı */
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070') no-repeat center center/cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Kartlar ve Görseller */
+.project-card {
+    border: none;
+    background: #1a1a1a;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    height: 300px;
+    object-fit: cover;
+    filter: grayscale(40%);
+}
+
+.project-card:hover img {
+    filter: grayscale(0%);
+}
+
+/* Butonlar */
+.btn-outline-light:hover {
+    background-color: #d4af37;
+    border-color: #d4af37;
+    color: #000;
+}
